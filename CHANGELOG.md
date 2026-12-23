@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.5](https://github.com/woodleighschool/jamf-user-sync/compare/v3.0.4...v3.0.5) (2026-12-23)
+
+
+### Bug Fixes
+
+* **go:** update module github.com/deploymenttheory/go-sdk-jamfpro-v2 (v0.18.0 → v0.19.0) ([#87](https://github.com/woodleighschool/jamf-user-sync/issues/87)) ([f4d07fc](https://github.com/woodleighschool/jamf-user-sync/commit/f4d07fce99a49d5aa3242a2a273e4b1ea805216f))
+
 ## [3.0.4](https://github.com/woodleighschool/jamf-user-sync/compare/v3.0.3...v3.0.4) (2026-12-17)
 
 
